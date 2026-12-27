@@ -17,17 +17,18 @@ export default function ItemCard({ title, place }: Props) {
 const styles = StyleSheet.create({
   card: {
     backgroundColor: '#ffffff',
-    borderRadius: 12,
-    padding: 16,
+    borderRadius: 16,
+    padding: 18,
     borderWidth: 1,
-    borderColor: '#e5e7eb',
+    borderColor: '#d5e3ea',
   },
   title: {
     fontSize: 18,
-    fontWeight: '600',
+    fontWeight: '700',
+    color: '#0f172a',
   },
   place: {
-    marginTop: 4,
-    color: '#6b7280',
+    marginTop: 6,
+    color: '#64748b',
   },
 });
